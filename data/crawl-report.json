@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:48:00.187Z",
+  "generatedAt": "2026-12-08T13:36:32.493Z",
   "dataSets": [
     "game-ddl",
     "game-version-ddl",
@@ -27,7 +27,7 @@
       ],
       "relatedItemCount": 1,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:56.297Z"
+      "checkedAt": "2026-12-08T13:36:28.131Z"
     },
     {
       "topicId": "game-ddl",
@@ -50,7 +50,7 @@
       ],
       "relatedItemCount": 1,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:55.151Z"
+      "checkedAt": "2026-12-08T13:36:29.721Z"
     },
     {
       "topicId": "game-ddl",
@@ -72,7 +72,7 @@
       ],
       "relatedItemCount": 3,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:54.036Z"
+      "checkedAt": "2026-12-08T13:36:28.185Z"
     },
     {
       "topicId": "game-ddl",
@@ -88,7 +88,7 @@
       "matchedMarkers": [],
       "relatedItemCount": 3,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:53.836Z"
+      "checkedAt": "2026-12-08T13:36:28.123Z"
     },
     {
       "topicId": "game-ddl",
@@ -104,7 +104,7 @@
       "matchedMarkers": [],
       "relatedItemCount": 1,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:54.060Z"
+      "checkedAt": "2026-12-08T13:36:28.121Z"
     },
     {
       "topicId": "game-ddl",
@@ -125,7 +125,7 @@
       ],
       "relatedItemCount": 1,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:54.503Z"
+      "checkedAt": "2026-12-08T13:36:28.602Z"
     },
     {
       "topicId": "game-ddl",
@@ -148,7 +148,7 @@
       ],
       "relatedItemCount": 3,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:56.721Z"
+      "checkedAt": "2026-12-08T13:36:29.990Z"
     },
     {
       "topicId": "game-ddl",
@@ -160,7 +160,7 @@
       "status": 200,
       "finalUrl": "https://www.thespike.gg/events/vct-2026-masters-london-2026/4148",
       "contentType": "text/html; charset=utf-8",
-      "title": "VCT 2026 - Masters London 2026 | THESPIKE.GG",
+      "title": "VCT 2026 - Masters London 2026 | VALORANT Esports Event | Overview | THESPIKE.GG",
       "matchedMarkers": [
         "Event",
         "2026",
@@ -171,7 +171,7 @@
       ],
       "relatedItemCount": 1,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:58.398Z"
+      "checkedAt": "2026-12-08T13:36:31.271Z"
     },
     {
       "topicId": "game-ddl",
@@ -187,7 +187,7 @@
       "matchedMarkers": [],
       "relatedItemCount": 2,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:56.534Z"
+      "checkedAt": "2026-12-08T13:36:29.986Z"
     },
     {
       "topicId": "game-version-ddl",
@@ -210,7 +210,7 @@
       ],
       "relatedItemCount": 3,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:59.480Z"
+      "checkedAt": "2026-12-08T13:36:32.101Z"
     },
     {
       "topicId": "game-version-ddl",
@@ -230,7 +230,7 @@
       ],
       "relatedItemCount": 0,
       "generatedItemCount": 0,
-      "checkedAt": "2026-12-01T19:47:59.162Z"
+      "checkedAt": "2026-12-08T13:36:32.117Z"
     },
     {
       "topicId": "steamgame-ddl",
@@ -249,7 +249,7 @@
       ],
       "relatedItemCount": 0,
       "generatedItemCount": 50,
-      "checkedAt": "2026-12-01T19:47:59.772Z"
+      "checkedAt": "2026-12-08T13:36:32.444Z"
     },
     {
       "topicId": "steamgame-ddl",
@@ -268,7 +268,7 @@
       ],
       "relatedItemCount": 0,
       "generatedItemCount": 50,
-      "checkedAt": "2026-12-01T19:47:59.831Z"
+      "checkedAt": "2026-12-08T13:36:32.424Z"
     }
   ]
 }
